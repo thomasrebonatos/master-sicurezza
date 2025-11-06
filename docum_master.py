@@ -1,1 +1,1 @@
-print ('sicurezza ver1')
+print ('sicurezza ver2')
