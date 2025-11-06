@@ -1,1 +1,1 @@
-print ('master ver1')
+print ('master ver2')
